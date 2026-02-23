@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { ChevronDown, ChevronUp, Download, Share2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { BarChart, Bar, LineChart, Line, PieChart, Pie, Cell, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from "recharts";
+import FAQSection from "@/components/FAQSection";
 
 /**
  * Design Philosophy: Modern Tech-Forward with Professional Elegance
@@ -631,14 +632,20 @@ export default function Home() {
         </div>
       </section>
 
+      {/* FAQ Section */}
+      <FAQSection />
+
       {/* Footer */}
       <footer className="border-t border-blue-900/30 bg-slate-950/50 py-12 px-4">
         <div className="container mx-auto text-center text-slate-400 text-sm">
           <p className="mb-4">
             Architectural Guide for Building an All-Journey Startup AI Agent
           </p>
-          <p>
+          <p className="mb-4">
             Based on system prompt analysis of Cursor, v0, Lovable, and ClickUp Brain
+          </p>
+          <p className="text-xs text-slate-500">
+            © 2026 Startup AI Agent Framework. All rights reserved.
           </p>
         </div>
       </footer>
